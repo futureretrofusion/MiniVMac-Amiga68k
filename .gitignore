@@ -1,0 +1,41 @@
+# Macintosh ROMs / copyrighted system software
+*.ROM
+*.rom
+MacII.ROM
+vMac.ROM
+
+# Disk images / user media
+*.dsk
+*.DSK
+disk*.dsk
+*.img
+*.IMG
+*.hfv
+*.HFV
+*.iso
+
+# Amiga ROM/Kickstart payloads
+kick*.rom
+Kickstart*
+kickstart*
+
+# Build products (root /build contains source-control scripts and is retained)
+/source/**/bin/
+/source/**/obj/
+/source/**/bld-*/
+/shared-hfs-bridge/bin/
+/shared-hfs-bridge/obj/
+/shared-hfs-bridge/bld-*/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.map
+*.log
+
+# Local/editor
+.DS_Store
+*~
+*.swp

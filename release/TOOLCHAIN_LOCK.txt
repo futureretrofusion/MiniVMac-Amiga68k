@@ -1,0 +1,16 @@
+Mini vMac AmigaOS 68k V0.5.20 (verified core V0.5.19)
+Generated: 2026-08-24T09:14:14+10:00
+
+Compiler:
+m68k-amigaos-gcc (GCC) 6.5.0b 20260807212032
+
+Assembler:
+GNU assembler (GNU Binutils) 2.39.0.241223-114644
+Copyright (C) 2022 Free Software Foundation, Inc.
+
+Linker:
+GNU ld (GNU Binutils) 2.46.0.20260504
+Copyright (C) 2026 Free Software Foundation, Inc.
+
+Assembler source commit:
+472f16ba0ad9ed551a92dd8a7c6b8fbe9bc98a4e

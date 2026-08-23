@@ -1,0 +1,11 @@
+cd ~/Downloads
+
+unzip -o Mini_vMac_Amiga68k_V0_5_19_Verified_GAS239_Native_Build.zip
+cd ~/Downloads/Mini_vMac_Amiga68k_V0_5_19_Verified_GAS239_Native_Build
+
+chmod +x \
+  audit_amiga_toolchain_v0519.sh \
+  build_minivmac_amiga68k_v0_5_19_all_variants_verified_gas239.sh
+
+./audit_amiga_toolchain_v0519.sh
+./build_minivmac_amiga68k_v0_5_19_all_variants_verified_gas239.sh
